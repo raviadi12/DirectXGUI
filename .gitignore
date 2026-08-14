@@ -1,0 +1,48 @@
+# Compiled Object files & Intermediate files
+*.obj
+*.o
+*.lib
+*.a
+*.exp
+*.ilk
+*.pdb
+*.idb
+
+# Executables & Build Outputs
+*.exe
+*.dll
+*.so
+*.dylib
+bin/
+build/
+out/
+Debug/
+Release/
+x64/
+x86/
+
+# Data, large datasets & Archive files
+*.csv
+*.tsv
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.rar
+
+# ImGui local configuration
+imgui.ini
+
+# Visual Studio & IDE files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vscode/
+.idea/
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
